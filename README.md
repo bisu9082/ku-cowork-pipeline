@@ -6,6 +6,8 @@ This repository now contains the local AutoResearchClaw v6.2 / MetaClaw assets a
 
 - `pipeline/system_prompt_gpt.md`: compact GPT-oriented pipeline prompt.
 - `pipeline/system_prompt.md`: full original pipeline prompt.
+- `pipeline/modules/`: per-step modules generated from `system_prompt.md` by `scripts/build_modules.py` (v7.6). Sessions read `00_core.md` plus the module for the current step. Do not edit modules by hand.
+- `pipeline/hooks/README.md`: Claude Code hook setup for `scripts/hooks/tex_guard.py` (em dash and `\cite` key checks on every save).
 - `pipeline/metaclaw/ku_publications.json`: KU publication and self-citation database.
 - `pipeline/metaclaw/figure_patterns.json`: journal and chart-type figure rules.
 - `pipeline/metaclaw/figure_revision_log.json`: figure revision log data.

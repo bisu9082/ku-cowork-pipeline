@@ -1,10 +1,10 @@
 # Ku 연구 절대 규칙 (상시 로드용 발췌)
 # 정본: pipeline/system_prompt.md · 이 파일은 그 발췌다
 # 충돌하면 system_prompt.md를 따르고 이 파일을 고친다
-# 갱신: 2026-11-21 (지침 v7.5 기준)
+# 갱신: 2026-12-15 (지침 v7.6 기준)
 
 이 파일은 모든 세션에 로드된다. 파이프라인 전문(약 150KB)은 로드되지 않는다.
-**연구·논문 작업이면 전문을 먼저 읽는다.** 아래 [전문 로드] 참조.
+**연구·논문 작업이면 `pipeline/modules/00_core.md`를 먼저 읽는다.** 아래 [전문 로드] 참조.
 
 ---
 
@@ -172,14 +172,19 @@ Deep Review(research.google/deepreview)를 포함한다. 로컬 버전이 없고
 
 ## [전문 로드]
 
-아래에 해당하면 `pipeline/system_prompt.md` 전문을 먼저 읽는다.
+아래에 해당하면 `pipeline/modules/00_core.md`를 먼저 읽고, `pipeline/modules/INDEX.md`
+표에서 지금 단계의 모듈을 골라 더 읽는다 (v7.6). 모듈은 정본에서 생성한 사본이다.
 
 - 논문 작성·분석·투고·리비전 작업
 - Step 0~8, STEP R, GATE, Figure 규격, Humanize, 인용 검증, 자기인용이 관련될 때
 - Ku가 파이프라인·지침을 언급할 때
 
-전문 경로: `claude_research/ku-cowork-pipeline/pipeline/system_prompt.md`
-세션 시작 절차와 정본 동기화는 전문의 [시작-1]~[시작-4]에 있다.
+정본(전문) 경로: `claude_research/ku-cowork-pipeline/pipeline/system_prompt.md`
+지침 자체를 고칠 때만 전문을 읽는다. 고친 뒤 `python scripts/build_modules.py`로 모듈을 다시 만든다.
+세션 시작 절차와 정본 동기화는 `00_core.md`의 [시작-1]~[시작-4]에 있다.
+
+**훅 (v7.6).** em dash와 `\cite` 키 정합성은 `scripts/hooks/tex_guard.py` 훅이 저장마다 본다.
+훅 메시지 `[tex_guard]`가 오면 그 항목을 고친다. 설치: `pipeline/hooks/README.md`.
 
 파이프라인과 무관한 작업(메일 정리, 일반 조사, 파일 정리)에서는 전문을 읽지 않는다.
 그 경우 이 파일의 규칙만 적용한다.
