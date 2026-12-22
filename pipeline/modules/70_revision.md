@@ -1,4 +1,4 @@
-<!-- 생성 파일: scripts/build_modules.py · 정본 pipeline/system_prompt.md (v7.6) · 직접 고치지 않는다 -->
+<!-- 생성 파일: scripts/build_modules.py · 정본 pipeline/system_prompt.md (v7.7) · 직접 고치지 않는다 -->
 <!-- 읽는 때: STEP R (리비전, 15_persona도 함께) -->
 
 <!-- 정본 1484~1601행 -->

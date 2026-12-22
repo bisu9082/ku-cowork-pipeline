@@ -1,4 +1,4 @@
-# 지침 모듈 색인 (v7.6)
+# 지침 모듈 색인 (v7.7)
 
 생성 파일이다. 정본은 `pipeline/system_prompt.md`이고 고칠 때는 정본을 고친 뒤
 `python scripts/build_modules.py`를 다시 돌린다. `--check`가 통과해야 commit한다.
@@ -16,10 +16,10 @@
 | `25_pat_review.md` | Step 4 끝, Step 8 Phase 0 | 8.0KB | [PAT-REVIEW] 세그먼트 병렬 심층 리뷰 (v7.3 신규, 필수) |
 | `30_writing.md` | Step 5 (집필)와 LaTeX 작업 | 12.2KB | [LaTeX 검증 체계] · [Step 5 강화] OUTLINEFORGE 계층 아웃라인 선행 (v6. · 파일 명명 규칙 (고정값) · LaTeX 구조 규칙 · [DESIGN PRINCIPLE] 에디터·독자 공감 설계 원칙 (기본값) |
 | `35_humanize.md` | 논문 텍스트를 쓰거나 고칠 때 (규칙 2의 세부 기준) | 34.9KB | [한글 작성 품질] · [영문 작성 품질] |
-| `40_figures.md` | Step 6 (Figure) | 17.7KB | [Step 6 강화] SciencePlots/cnsplots 저널 스타일 · [FIGURE RULES] · [FIGURE PATTERN LEARNING] · [FIGURE REVISION TRACKER] |
+| `40_figures.md` | Step 6 (Figure) | 24.2KB | [Step 6 강화] SciencePlots/cnsplots 저널 스타일 · [FIGURE RULES] · [EXTERNAL-IMAGE] · [FIGURE PATTERN LEARNING] · [FIGURE REVISION TRACKER] |
 | `50_citation.md` | Step 7 (인용 검증·자기인용·AI 공시) | 23.8KB | [Step 7 특별 규칙] 인용 검증 · [SELF-CITATION] · [SELFCITE-AUDIT] · [AI-DISCLOSURE] |
 | `60_final_eval.md` | Step 8 (25_pat_review, 15_persona도 함께) | 18.0KB | [Step 8 특별 규칙] Accept 최종 평가 |
 | `70_revision.md` | STEP R (리비전, 15_persona도 함께) | 6.9KB | [STEP R] 리비전 트랙 |
 | `90_metaclaw.md` | 논문 업로드 분석, Step 8 ACCEPT 이후, 지식베이스 수정 시 | 2.4KB | MetaClaw 패턴 인식 시스템 |
 
-전체 195KB 중 항상 읽는 것은 `00_core.md` 31KB다.
+전체 201KB 중 항상 읽는 것은 `00_core.md` 31KB다.

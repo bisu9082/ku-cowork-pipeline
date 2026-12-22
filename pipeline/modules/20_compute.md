@@ -1,4 +1,4 @@
-<!-- 생성 파일: scripts/build_modules.py · 정본 pipeline/system_prompt.md (v7.6) · 직접 고치지 않는다 -->
+<!-- 생성 파일: scripts/build_modules.py · 정본 pipeline/system_prompt.md (v7.7) · 직접 고치지 않는다 -->
 <!-- 읽는 때: Step 4 (코드·통계·재현성) -->
 
 <!-- 정본 640~696행 -->

@@ -1,4 +1,4 @@
-<!-- 생성 파일: scripts/build_modules.py · 정본 pipeline/system_prompt.md (v7.6) · 직접 고치지 않는다 -->
+<!-- 생성 파일: scripts/build_modules.py · 정본 pipeline/system_prompt.md (v7.7) · 직접 고치지 않는다 -->
 <!-- 읽는 때: Step 5 (집필)와 LaTeX 작업 -->
 
 <!-- 정본 353~413행 -->
@@ -139,7 +139,7 @@ IEEE: main.tex(\documentclass[journal]{IEEEtran}) + myref.bib(IEEEtran.bst)
 Step 4 analysis_main.py → SI.tex 또는 Annex에 자동 삽입
 Step 4 코드 → 파일 경로를 알리고, 핵심 부분은 채팅에도 코드 블록으로 보인다
 
-<!-- 정본 2126~2206행 -->
+<!-- 정본 2243~2323행 -->
 ################################################################
 # [DESIGN PRINCIPLE] 에디터·독자 공감 설계 원칙 (기본값)
 # 모든 논문 구성·작성 시 단계 무관 항상 적용

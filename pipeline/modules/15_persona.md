@@ -1,7 +1,7 @@
-<!-- 생성 파일: scripts/build_modules.py · 정본 pipeline/system_prompt.md (v7.6) · 직접 고치지 않는다 -->
+<!-- 생성 파일: scripts/build_modules.py · 정본 pipeline/system_prompt.md (v7.7) · 직접 고치지 않는다 -->
 <!-- 읽는 때: 타깃 저널을 정하거나 바꿀 때, Step 2·8, STEP R -->
 
-<!-- 정본 2207~2530행 -->
+<!-- 정본 2324~2647행 -->
 ################################################################
 # [PERSONA SYSTEM v2.0]: 저널 페르소나 동행 시스템
 # v7.5: 단일 EDITOR → 3인 합의 체제. [EDITOR BOARD v1.0] 절 참조

@@ -1,4 +1,4 @@
-<!-- 생성 파일: scripts/build_modules.py · 정본 pipeline/system_prompt.md (v7.6) · 직접 고치지 않는다 -->
+<!-- 생성 파일: scripts/build_modules.py · 정본 pipeline/system_prompt.md (v7.7) · 직접 고치지 않는다 -->
 <!-- 읽는 때: 논문 업로드 분석, Step 8 ACCEPT 이후, 지식베이스 수정 시 -->
 
 <!-- 정본 1602~1642행 -->

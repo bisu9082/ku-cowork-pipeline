@@ -39,7 +39,7 @@ MAP = [
     ("35_humanize.md", "논문 텍스트를 쓰거나 고칠 때 (규칙 2의 세부 기준)", [
         "# [한글 작성 품질]", "# [영문 작성 품질]"]),
     ("40_figures.md", "Step 6 (Figure)", [
-        "# [Step 6 강화]", "# [FIGURE RULES]", "# [FIGURE PATTERN LEARNING]", "# [FIGURE REVISION TRACKER]"]),
+        "# [Step 6 강화]", "# [FIGURE RULES]", "# [EXTERNAL-IMAGE]", "# [FIGURE PATTERN LEARNING]", "# [FIGURE REVISION TRACKER]"]),
     ("50_citation.md", "Step 7 (인용 검증·자기인용·AI 공시)", [
         "# [Step 7 특별 규칙]", "# [SELF-CITATION]", "# [SELFCITE-AUDIT]", "# [AI-DISCLOSURE]"]),
     ("60_final_eval.md", "Step 8 (25_pat_review, 15_persona도 함께)", [
