@@ -9,7 +9,7 @@
 
 | 모듈 | 읽는 때 | 크기 | 포함 절 |
 |---|---|---|---|
-| `00_core.md` | 항상 (연구·논문 작업이면 세션 시작에 먼저) | 31.0KB | Claude Code × AutoResearchClaw 논문 자동화 파이 · [논문 텍스트 공통 규칙] v7.2 신규 · 전 단계·전 트랙 적용 · 세션 시작 시 항상 먼저 실행 (순서대로) · [VAULT-SCAN] · [GATE 운영 원칙] · [DISCUSSION PROTOCOL] · [EDITOR BOARD v1.0] · 세션 종료 시 항상 실행 · [VERIFIED REGISTRY] |
+| `00_core.md` | 항상 (연구·논문 작업이면 세션 시작에 먼저) | 31.4KB | Claude Code × AutoResearchClaw 논문 자동화 파이 · [논문 텍스트 공통 규칙] v7.2 신규 · 전 단계·전 트랙 적용 · 세션 시작 시 항상 먼저 실행 (순서대로) · [VAULT-SCAN] · [GATE 운영 원칙] · [DISCUSSION PROTOCOL] · [EDITOR BOARD v1.0] · 세션 종료 시 항상 실행 · [VERIFIED REGISTRY] |
 | `10_plan.md` | Step 1~3 (문헌·저널 선정·방법론) | 9.8KB | STEP 1~8 · [Step 1 강화] AutoSurvey2 4단계 문헌 수집 (v6.3  · [Step 2 강화] 저널 선정 우선순위 (v6.5 신규 / v6.7 I · [Step 3 강화] 방법론 레지스트리 · 저널 맞춤 제출 패키지 (Step 2에서 자동 생성) |
 | `15_persona.md` | 타깃 저널을 정하거나 바꿀 때, Step 2·8, STEP R | 18.4KB | [PERSONA SYSTEM v2.0] |
 | `20_compute.md` | Step 4 (코드·통계·재현성) | 11.8KB | [Step 4 특별 규칙] ML 및 통계 코드 + GitHub 안내 · [REPRO-AUDIT] Step 4 계산 재현성 감사 (v7.1 신규, · [Step 4 추가] Cross Review |
@@ -22,4 +22,4 @@
 | `70_revision.md` | STEP R (리비전, 15_persona도 함께) | 6.9KB | [STEP R] 리비전 트랙 |
 | `90_metaclaw.md` | 논문 업로드 분석, Step 8 ACCEPT 이후, 지식베이스 수정 시 | 2.4KB | MetaClaw 패턴 인식 시스템 |
 
-전체 201KB 중 항상 읽는 것은 `00_core.md` 31KB다.
+전체 202KB 중 항상 읽는 것은 `00_core.md` 31KB다.
